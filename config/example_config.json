@@ -1,0 +1,20 @@
+{
+  "random_state": 42,
+  "test_size": 0.2,
+  "n_splits": 5,
+  "latent_dim": 6,
+  "beta": 0.3,
+  "epochs": 200,
+  "batch_size": 16,
+  "val_split": 0.2,
+  "learning_rate": 0.001,
+  "patience_early_stop": 20,
+  "patience_reduce_lr": 10,
+  "id_col_imaging": "SubjectID",
+  "id_col_clinical": "ID",
+  "label_col": "MGMT",
+  "t1_path": "data/raw/Radiomic_Features_CaPTk_automaticsegm_T1GD_NC.csv",
+  "flair_path": "data/raw/Radiomic_Features_CaPTk_automaticsegm_FLAIR_NC.csv",
+  "clinical_path": "data/raw/UPENN-GBM_clinical_info_v2.1.csv",
+  "output_dir": "artifacts"
+}
